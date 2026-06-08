@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srinivasan Jewellery | Heritage. Purity. Trust.</title>
+  <meta name="description" content="Srinivasan Jewellery, Tirunelveli - Crafting heirloom jewellery for three generations of South Indian families since 1952. Explore gold, silver, diamonds, and our special savings schemes.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Utilities Bar -->
+  <div class="top-bar">
+    <div class="top-bar-container">
+      <div class="top-bar-left">
+        <span class="info-item">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Tirunelveli, Tamil Nadu
+        </span>
+        <span class="info-item">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Toll Free: 1800 233 4455
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <!-- Live rates ticker details -->
+        <div class="rate-ticker">
+          <span class="rate-item">22K Gold: <strong id="gold-22k-rate">₹7,180</strong>/g <span class="rate-indicator up">▲ 0.4%</span></span>
+          <span class="rate-separator">|</span>
+          <span class="rate-item">Silver: <strong id="silver-rate">₹94</strong>/g <span class="rate-indicator down">▼ 0.2%</span></span>
+        </div>
+        <a href="#schemes" class="top-link">Track Order</a>
+        <a href="#visit-us" class="top-link">Store Locator</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <!-- Logo Monogram -->
+      <a href="#" class="logo-area">
+        <div class="logo-monogram">SJ</div>
+        <div class="logo-text">
+          <span class="brand-name">Srinivasan</span>
+          <span class="brand-sub">JEWELLERY &mdash; SINCE 1952</span>
+        </div>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-bar-container">
+        <input type="text" id="catalog-search" placeholder="Search for chains, rings, bangles, necklaces...">
+        <button class="search-btn" id="search-trigger">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+      </div>
+
+      <!-- Action Icons -->
+      <div class="header-actions">
+        <button class="action-icon-btn" id="wishlist-btn" title="Wishlist">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <span class="badge" id="wishlist-count">0</span>
+        </button>
+        <button class="action-icon-btn" id="profile-btn" title="My Account">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        </button>
+        <button class="action-icon-btn" id="cart-btn" title="Shopping Bag">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M17.21 9l-4.38-6.56c-.19-.28-.51-.44-.83-.44-.32 0-.64.16-.83.44L6.79 9H2c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-4.79zM9 9l3-4.5L15 9H9zm13 11H2v-9h20v9zM12 13c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+      <div class="nav-container">
+        <ul>
+          <li><a href="#catalog" class="nav-link active" data-category="gold">Gold</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="silver">Silver</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="diamond">Diamond</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="platinum">Platinum</a></li>
+          <li class="dropdown">
+            <a href="#catalog" class="nav-link" data-category="bridal">Bridal</a>
+            <div class="dropdown-content">
+              <a href="#catalog" data-tag="bridal-necklaces">Bridal Necklaces</a>
+              <a href="#catalog" data-tag="bridal-bangles">Bridal Bangles</a>
+              <a href="#catalog" data-tag="bridal-sets">Complete Heritage Sets</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#catalog" class="nav-link" data-category="collections">Collections</a>
+            <div class="dropdown-content">
+              <a href="#catalog" data-tag="antique">Antique Harams</a>
+              <a href="#catalog" data-tag="temple">Temple Jewellery</a>
+              <a href="#catalog" data-tag="lightweight">Light Weight Office Wear</a>
+              <a href="#catalog" data-tag="kids">Kids Collections</a>
+            </div>
+          </li>
+          <li><a href="#schemes" class="nav-link">Gold Scheme</a></li>
+          <li><a href="#visit-us" class="nav-link">Stores</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Red Scrolling Announcement Bar -->
+  <div class="announcement-strip">
+    <div class="marquee-content">
+      <span>♦ LIFETIME BUYBACK GUARANTEE</span>
+      <span>♦ DIAMOND EXHIBITION - LIMITED PERIOD OFFER</span>
+      <span>♦ FREE SHIPPING ACROSS TAMIL NADU</span>
+      <span>♦ BIS HALLMARKED 916 PURE GOLD</span>
+      <span>♦ ZERO DEDUCTION ON OLD GOLD EXCHANGE</span>
+      <span>♦ LIFETIME BUYBACK GUARANTEE</span>
+      <span>♦ DIAMOND EXHIBITION - LIMITED PERIOD OFFER</span>
+      <span>♦ FREE SHIPPING ACROSS TAMIL NADU</span>
+      <span>♦ BIS HALLMARKED 916 PURE GOLD</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="home">
+      <div class="slider-wrapper">
+        
+        <!-- Slide 1: Diamond Exhibition -->
+        <div class="slide active" id="slide-1">
+          <div class="slide-image-container">
+            <img src="assets/hero_diamond_exhibition.png" alt="Diamond Exhibition Bangles">
+            <div class="slide-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <p class="subtitle">LIMITED PERIOD ONLY</p>
+            <h1 class="title">Diamond Exhibition</h1>
+            <div class="va-strip">
+              <span>VA - 0%</span>
+              <span class="divider">|</span>
+              <span>MC - 0%</span>
+            </div>
+            <p class="price-line">Rs. 56,000 / CARAT</p>
+            <p class="tagline">Separate Exhibition Counter</p>
+            <div class="slide-buttons">
+              <a href="#catalog" class="btn btn-primary btn-explore" data-target="diamond">EXPLORE DIAMONDS</a>
+              <a href="#visit-us" class="btn btn-secondary btn-visit">VISIT STORE</a>
+            </div>
+            <div class="slide-stores">TIRUNELVELI | MADURAI | CHENNAI</div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Bridal Heritage -->
+        <div class="slide" id="slide-2">
+          <div class="slide-image-container">
+            <img src="assets/hero_bridal_heritage.png" alt="Bridal Heritage Necklace">
+            <div class="slide-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <p class="subtitle">THE HERITAGE SERIES</p>
+            <h1 class="title">South Indian Bridal</h1>
+            <div class="va-strip">
+              <span>916 HALLMARKED GOLD</span>
+              <span class="divider">|</span>
+              <span>ESTD 1952</span>
+            </div>
+            <p class="price-line">PURE HEIRLOOM ARTISTRY</p>
+            <p class="tagline">Handcrafted by master artisans for your special day</p>
+            <div class="slide-buttons">
+              <a href="#catalog" class="btn btn-primary btn-explore" data-target="bridal">EXPLORE BRIDAL</a>
+              <a href="#visit-us" class="btn btn-secondary btn-visit">VISIT STORE</a>
+            </div>
+            <div class="slide-stores">TIRUNELVELI TOWN SHOWROOM</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Slider Controls -->
+      <button class="slider-arrow prev" id="slide-prev">
+        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+      </button>
+      <button class="slider-arrow next" id="slide-next">
+        <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+
+      <!-- Slider Indicators -->
+      <div class="slider-indicators">
+        <span class="indicator active" data-slide="0"></span>
+        <span class="indicator" data-slide="1"></span>
+      </div>
+    </section>
+
+    <!-- Quick Features Strip -->
+    <section class="features-strip">
+      <div class="features-container">
+        <div class="feature-item">
+          <div class="feature-icon">👑</div>
+          <div class="feature-text">
+            <h3>Purity Guaranteed</h3>
+            <p>100% BIS 916 Hallmarked Gold</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🛡️</div>
+          <div class="feature-text">
+            <h3>Lifetime Buyback</h3>
+            <p>Easy exchanges and buyback schemes</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎨</div>
+          <div class="feature-text">
+            <h3>Zero Making Charge Items</h3>
+            <p>On select wedding collections</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📍</div>
+          <div class="feature-text">
+            <h3>Trusted Heritage</h3>
+            <p>Serving South India since 1952</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Rates Deep-Dive -->
+    <section class="rates-section" id="rates">
+      <div class="section-container">
+        <div class="rates-card-grid">
+          
+          <div class="rates-display-card">
+            <h2>Today's Live Rate</h2>
+            <p class="subtitle">Tirunelveli Region (Updated: Live)</p>
+            
+            <div class="rate-row-main">
+              <div class="rate-block">
+                <span class="rate-label">22K Gold (Per Gram)</span>
+                <span class="rate-val" id="card-gold-22k">₹7,180</span>
+                <span class="trend up" id="trend-gold-22k">▲ +₹30 (0.4%)</span>
+              </div>
+              <div class="rate-block">
+                <span class="rate-label">24K Gold (Per Gram)</span>
+                <span class="rate-val" id="card-gold-24k">₹7,833</span>
+                <span class="trend up" id="trend-gold-24k">▲ +₹33 (0.4%)</span>
+              </div>
+              <div class="rate-block">
+                <span class="rate-label">Pure Silver (Per Gram)</span>
+                <span class="rate-val" id="card-silver">₹94.00</span>
+                <span class="trend down" id="trend-silver">▼ -₹0.20 (0.2%)</span>
+              </div>
+            </div>
+            
+            <div class="rates-calc-quick">
+              <h3>Quick Jewellery Price Estimator</h3>
+              <form id="quick-calc-form" onsubmit="return false;">
+                <div class="form-row-quick">
+                  <div class="input-group">
+                    <label for="calc-type">Metal</label>
+                    <select id="calc-type">
+                      <option value="22kgold">Gold 22K (Jewellery)</option>
+                      <option value="24kgold">Gold 24K (Coins)</option>
+                      <option value="silver">Silver</option>
+                    </select>
+                  </div>
+                  <div class="input-group">
+                    <label for="calc-weight">Weight (Grams)</label>
+                    <input type="number" id="calc-weight" min="0.1" step="0.01" value="8" placeholder="e.g. 8">
+                  </div>
+                  <div class="input-group">
+                    <label for="calc-va">Making / VA Charge (%)</label>
+                    <input type="number" id="calc-va" min="0" max="35" value="12" placeholder="e.g. 12">
+                  </div>
+                </div>
+                <div class="calc-results-bar">
+                  <div class="calc-total">Estimated Cost: <strong id="calc-total-val">₹64,332</strong>*</div>
+                  <small>*Excluding 3% GST. Simulated calculation only.</small>
+                </div>
+              </form>
+            </div>
+          </div>
+          
+          <div class="rates-chart-card">
+            <h3>Gold Price Trends</h3>
+            <p>Visualizing price stability and growth</p>
+            <div class="chart-mockup">
+              <div class="chart-bar-container">
+                <div class="chart-bar" style="height: 60%;" data-val="₹6,920"><span>Apr 2026</span></div>
+                <div class="chart-bar" style="height: 75%;" data-val="₹7,040"><span>May 2026</span></div>
+                <div class="chart-bar active" style="height: 90%;" data-val="₹7,180"><span>Jun 2026</span></div>
+              </div>
+              <div class="chart-legend">
+                <span>Gold Rate per gram (22K) rising securely over time.</span>
+              </div>
+            </div>
+            <div class="rates-bulletin">
+              <h4>Why Buy from Srinivasan?</h4>
+              <ul>
+                <li>✓ Transparent rates with zero hidden weights.</li>
+                <li>✓ Accurate computerized carat testing available.</li>
+                <li>✓ Full resale value index for our standard items.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold Scheme & Calculator -->
+    <section class="scheme-section" id="schemes">
+      <div class="section-container">
+        
+        <div class="scheme-grid">
+          <!-- Text and visual description of the gold scheme -->
+          <div class="scheme-details">
+            <span class="badge-gold">SMART SAVINGS</span>
+            <h2>Srinivasan Gold Savings Scheme</h2>
+            <p class="lead-text">Accumulate gold monthly and save up to 100% on value addition (VA) and making charges!</p>
+            
+            <div class="scheme-image-wrap">
+              <img src="assets/scheme_gold_savings.png" alt="Srinivasan Gold Scheme">
+              <div class="scheme-points">
+                <div class="point-item">
+                  <span class="point-num">0%</span>
+                  <span class="point-text">No Making Charges & Value Addition on maturity</span>
+                </div>
+                <div class="point-item">
+                  <span class="point-num">11</span>
+                  <span class="point-text">Easy monthly installments of fixed amounts</span>
+                </div>
+                <div class="point-item">
+                  <span class="point-num">100%</span>
+                  <span class="point-text">Flexibility of choosing cash or weight basis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Scheme Calculator -->
+          <div class="scheme-calculator-card">
+            <h3>Calculate Your Accumulation</h3>
+            <p>Plan your investment and view your savings upon completion of 11 months.</p>
+            
+            <div class="calculator-inputs">
+              <label for="monthly-amount">Select or Enter Monthly Installment</label>
+              <div class="btn-group-amounts">
+                <button class="amount-btn active" data-val="2000">₹2,000</button>
+                <button class="amount-btn" data-val="5000">₹5,000</button>
+                <button class="amount-btn" data-val="10000">₹10,000</button>
+                <button class="amount-btn" data-val="20000">₹20,000</button>
+              </div>
+              <div class="custom-amount-input">
+                <span class="currency-symbol">₹</span>
+                <input type="number" id="custom-amount" min="1000" step="500" placeholder="Other monthly amount (Min. ₹1,000)">
+              </div>
+            </div>
+
+            <div class="calculator-outputs">
+              <div class="output-row">
+                <span>Total Installments Paid (11 Months)</span>
+                <strong id="calc-total-paid">₹22,000</strong>
+              </div>
+              <div class="output-row highlight">
+                <span>Gold Weight Accumulated (approx)</span>
+                <strong id="calc-gold-grams">3.06 Grams</strong>
+              </div>
+              <div class="output-row">
+                <span>VA/Making Charges Waived (Save ~14%)</span>
+                <strong class="text-gold" id="calc-va-saved">₹3,080</strong>
+              </div>
+              <hr class="calc-divider">
+              <div class="output-row total-benefit">
+                <span>Effective Total Value Benefits</span>
+                <strong id="calc-total-benefit">₹25,080</strong>
+              </div>
+            </div>
+
+            <div class="calculator-cta">
+              <button class="btn btn-primary w-100" id="enroll-scheme-btn">ENROLL IN SCHEME NOW</button>
+              <p class="fine-print">Calculations based on current live gold rate: ₹7,180/g. Terms and conditions apply.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="section-container">
+        
+        <div class="catalog-header">
+          <div class="title-area">
+            <h2>Our Exquisite Collections</h2>
+            <p>Handcrafted jewellery for every milestone and celebration</p>
+          </div>
+          
+          <div class="catalog-search-row">
+            <input type="text" id="catalog-inner-search" placeholder="Filter bangles, rings, necklaces...">
+            <div class="category-icon-tabs">
+              <button class="icon-tab active" data-type="all" title="All items">All</button>
+              <button class="icon-tab" data-type="necklace" title="Necklaces">📿 Necklaces</button>
+              <button class="icon-tab" data-type="bangle" title="Bangles">⭕ Bangles</button>
+              <button class="icon-tab" data-type="ring" title="Rings">💍 Rings</button>
+              <button class="icon-tab" data-type="earring" title="Earrings">👂 Earrings</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catalog Category Filter Tabs -->
+        <div class="catalog-tabs">
+          <button class="tab-link active" data-cat="all">All Metals</button>
+          <button class="tab-link" data-cat="gold">Gold Collection</button>
+          <button class="tab-link" data-cat="silver">Silver & Antique</button>
+          <button class="tab-link" data-cat="diamond">Diamond Exhibition</button>
+          <button class="tab-link" data-cat="bridal">Bridal Heritage</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-list">
+          <!-- Products will be generated dynamically by JavaScript -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Showroom Virtual Tour & Video -->
+    <section class="video-section">
+      <div class="video-container">
+        <div class="video-overlay-text">
+          <span class="sub-logo">SJ</span>
+          <h2>A Legacy of Pure Craftsmanship</h2>
+          <p>Step inside our Tirunelveli Town showroom and discover designs crafted for lifetimes.</p>
+          <button class="btn btn-primary" id="play-video-btn">
+            <svg class="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            WATCH VIRTUAL TOUR
+          </button>
+        </div>
+        <img class="video-placeholder-img" src="assets/store_front_view.png" alt="Srinivasan Showroom Interior">
+      </div>
+    </section>
+
+    <!-- Store Locator & Contact Us -->
+    <section class="locator-section" id="visit-us">
+      <div class="section-container">
+        <div class="locator-grid">
+          
+          <div class="contact-info-card">
+            <h2>Visit Our Showroom</h2>
+            <p>Our flagship store is located in the historic town of Tirunelveli. Drop in to witness our collections first-hand.</p>
+            
+            <div class="address-details">
+              <div class="detail-item">
+                <span class="det-icon">📍</span>
+                <div class="det-text">
+                  <h3>Address</h3>
+                  <p>Bazaar, 67, Koolakkadai St,<br>Tirunelveli Town, Tirunelveli,<br>Tamil Nadu 627006</p>
+                </div>
+              </div>
+              
+              <div class="detail-item">
+                <span class="det-icon">📞</span>
+                <div class="det-text">
+                  <h3>Phone Numbers</h3>
+                  <p>Mobile: +91 75986 15095<br>Toll Free: 1800 233 4455</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="det-icon">✉️</span>
+                <div class="det-text">
+                  <h3>Customer Care Email</h3>
+                  <p>care@srinivasanjewellery.com</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="det-icon">⏰</span>
+                <div class="det-text">
+                  <h3>Showroom Hours</h3>
+                  <p>Mon - Sat: 10:00 AM - 9:00 PM<br>Sun: 10:00 AM - 8:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="store-actions">
+              <a href="https://maps.google.com/?q=bazaar, 67, Koolakkadai St, Tirunelveli Town, Tirunelveli, Tamil Nadu 627006" target="_blank" class="btn btn-secondary">
+                GET DIRECTIONS ON GOOGLE MAPS
+              </a>
+            </div>
+          </div>
+
+          <div class="enquiry-card">
+            <h3>Online Enquiry Form</h3>
+            <p>Have questions about gold rates, custom designs, or schemes? Send us a message.</p>
+            
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" required placeholder="e.g. Srinivasan Rajan">
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" required placeholder="e.g. 7598615095">
+              </div>
+              <div class="form-group">
+                <label for="enquiry-type">Subject</label>
+                <select id="enquiry-type">
+                  <option value="scheme">Gold Savings Scheme Enrollment</option>
+                  <option value="custom">Custom Design Order</option>
+                  <option value="exhibition">Diamond Exhibition Details</option>
+                  <option value="other">General Enquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" rows="4" required placeholder="Describe the jewellery design or details you require..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">SUBMIT ENQUIRY</button>
+            </form>
+            <div id="form-success-msg" class="success-message" style="display:none;">
+              ✓ Message submitted successfully! Our representative will call you shortly.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Stay Connected Newsletter Bar -->
+  <section class="newsletter-bar">
+    <div class="newsletter-container">
+      <p class="subtitle">STAY CONNECTED</p>
+      <h2>Join the Srinivasan Circle</h2>
+      <p class="desc">Get early access to new collections, exclusive events, and special offers.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" id="newsletter-email" required placeholder="Enter your email address">
+        <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+      </form>
+      <div id="newsletter-success" class="newsletter-success-msg" style="display:none;">
+        ✓ Welcome to the Circle! Check your email for special updates.
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <div class="logo-monogram small">SJ</div>
+          <span class="footer-brand-title">Srinivasan Jewellery</span>
+        </div>
+        <p class="since-text">SINCE 1952</p>
+        <p class="desc">Crafting heirloom jewellery for three generations of South Indian families. Heritage. Purity. Trust.</p>
+        
+        <div class="social-links">
+          <a href="#" class="social-icon" title="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79z"/></svg>
+          </a>
+          <a href="#" class="social-icon" title="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m8.4 2.25a.75.75 0 0 1 .75.75.75.75 0 0 1-.75.75.75.75 0 0 1-.75-.75.75.75 0 0 1 .75-.75M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" title="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09v1.68c0 .6-.03 1.29-.1 2.09-.06.8-.15 1.43-.28 1.9-.22.78-.83 1.4-1.61 1.62-.48.13-1.11.22-1.9.28-.8.07-1.49.1-2.09.1H8.16c-.6 0-1.29-.03-2.09-.1-.8-.06-1.43-.15-1.9-.28-.78-.22-1.4-.83-1.62-1.61-.13-.48-.22-1.11-.28-1.9-.07-.8-.1-1.49-.1-2.09v-1.68c0-.6.03-1.29.1-2.09.06-.8.15-1.43.28-1.9.22-.78.83-1.4 1.61-1.62.48-.13 1.11-.22 1.9-.28.8-.07 1.49-.1 2.09-.1h8.16c.6 0 1.29.03 2.09.1.8.06 1.43.15 1.9.28.78.22 1.4.83 1.62 1.61z"/></svg>
+          </a>
+          <a href="#" class="social-icon" title="Pinterest">
+            <svg viewBox="0 0 24 24"><path d="M9.04 21.54c.42-1.37.82-2.73 1.14-4.13.1-.42-.06-.88-.42-1.16a6.2 6.2 0 0 1-2.4-4.9c0-3.9 3.2-7.1 7.1-7.1 3.9 0 7.1 3.2 7.1 7.1 0 4.1-3 7.6-7.1 7.6-.8 0-1.57-.26-2.22-.76-.3-.23-.69-.2-.96.07l-.92.92c-.38.38-.41.97-.13 1.4 1.27 1.96 3.65 3.1 6.07 2.7 4.96-.8 8.6-5.5 8.04-10.74C23.75 4.8 19 1.15 13.84 1.4 8.7 1.66 4.6 5.82 4.15 10.96c-.24 2.8.63 5.4 2.33 7.37.36.42.34 1.05-.06 1.45l-.75.75c-.38.38-.97.41-1.4.13A11.75 11.75 0 0 1 .53 13.8C-.47 8.35 2.5 3.03 7.9 1.1 13.3-.84 19.5 1.16 22.3 6.05c2.8 4.9 1.7 11.23-2.6 14.86-1.95 1.64-4.5 2.45-7 2.25-1.5-.1-2.8-.75-3.66-1.62z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="gold">Gold Collection</a></li>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="silver">Silver & Gift Articles</a></li>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="diamond">Diamond Jewelry</a></li>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="platinum">Platinum Collection</a></li>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="bridal">Bridal Wear</a></li>
+          <li><a href="#catalog" class="footer-shop-link" data-cat="all">All Collections</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Customer Care</h3>
+        <ul>
+          <li><a href="#visit-us">Contact Us</a></li>
+          <li><a href="#rates">Live Price Ticker</a></li>
+          <li><a href="#schemes">Gold Savings Scheme</a></li>
+          <li><a href="#visit-us">Exchanges & Buybacks</a></li>
+          <li><a href="#visit-us">Showroom Guidelines</a></li>
+          <li><a href="#visit-us">Certifications & Hallmarks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h3>Visit Us</h3>
+        <p class="foot-address">
+          <span>📍</span> Bazaar, 67, Koolakkadai St,<br>Tirunelveli Town, Tirunelveli,<br>Tamil Nadu 627006
+        </p>
+        <p class="foot-phone"><span>📞</span> +91 75986 15095</p>
+        <p class="foot-email"><span>✉️</span> care@srinivasanjewellery.com</p>
+        <p class="foot-hours">
+          <span>⏰</span> Mon - Sat: 10:00 AM - 9:00 PM<br>
+          <span style="visibility:hidden">⏰</span> Sun: 10:00 AM - 8:00 PM
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p class="copy-text">&copy; 2026 Srinivasan Jewellery. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#" class="cert-link"><span>✓</span> BIS Certified 916</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+    <!-- Call Shortcut -->
+    <a href="tel:7598615095" class="floating-btn call-btn" title="Call Us">
+      <svg class="float-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+    <!-- WhatsApp Chat -->
+    <a href="https://wa.me/917598615095?text=Hello%2C%20I%20am%20interested%20in%20Srinivasan%20Jewellery%20designs%20and%20Gold%20savings%20scheme." target="_blank" class="floating-btn whatsapp-btn" title="Chat on WhatsApp">
+      <svg class="float-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm5.824-3.488c1.647.978 3.238 1.487 4.874 1.488 5.505 0 9.985-4.475 9.988-9.98 0-2.667-1.039-5.176-2.927-7.065A9.9 9.9 0 0 0 10.74 2.052C5.23 2.052.75 6.53.747 12.037c-.001 1.77.472 3.42 1.368 4.795l-1.002 3.66 3.766-.98zM16.52 14.3c-.225-.112-1.33-.656-1.537-.733-.207-.076-.358-.112-.508.112-.15.225-.58.733-.711.884-.132.15-.263.169-.488.056-.225-.112-.949-.349-1.808-1.117-.667-.595-1.117-1.33-1.248-1.555-.132-.225-.014-.347.099-.459.102-.101.225-.263.338-.394.112-.132.15-.225.225-.375.075-.15.038-.281-.019-.394-.056-.112-.508-1.226-.696-1.678-.183-.441-.365-.38-.508-.387-.132-.007-.282-.008-.431-.008-.15 0-.394.056-.601.281-.207.225-.788.77-1.3 1.368s-.863 1.182-1.163 1.707c-.3.526-.032.812.08 1.248 1.12 4.316 4.312 6.556 7.425 7.425.845.236 1.62.263 2.21.175.66-.098 1.33-.544 1.517-1.043.187-.5.187-.93.131-1.043-.056-.113-.206-.17-.431-.282z"/></svg>
+    </a>
+  </div>
+
+  <!-- Dialog / Modals -->
+  <!-- Enrollment / Quick Pay Dialog -->
+  <div class="modal-backdrop" id="enrollment-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="close-enrollment">&times;</button>
+      <div class="modal-header">
+        <h3>Enroll in Gold Savings Scheme</h3>
+        <p>Start your savings journey with Srinivasan Jewellery today.</p>
+      </div>
+      <div class="modal-body">
+        <form id="scheme-enrollment-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="enroll-name">Full Name</label>
+              <input type="text" id="enroll-name" required placeholder="e.g. Anand Kumar">
+            </div>
+            <div class="form-group">
+              <label for="enroll-phone">Mobile Number</label>
+              <input type="tel" id="enroll-phone" required placeholder="e.g. 7598615095">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="enroll-email">Email Address (Optional)</label>
+              <input type="email" id="enroll-email" placeholder="e.g. anand@gmail.com">
+            </div>
+            <div class="form-group">
+              <label for="enroll-amount">Monthly Scheme Amount</label>
+              <select id="enroll-amount">
+                <option value="2000">₹2,000 / month</option>
+                <option value="5000">₹5,000 / month</option>
+                <option value="10000">₹10,000 / month</option>
+                <option value="20000">₹20,000 / month</option>
+                <option value="custom">Other Amount (Contact Representative)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="enroll-basis">Savings Scheme Mode</label>
+            <div class="radio-group">
+              <label><input type="radio" name="scheme-mode" value="weight" checked> Gold Weight Basis (Gold Grams credited monthly)</label>
+              <label><input type="radio" name="scheme-mode" value="value"> Gold Value Basis (Equivalent cash accumulated)</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label><input type="checkbox" required> I agree to the terms of service of the Srinivasan Gold Savings Scheme including maturity rules.</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">PROCEED TO SCHEME PAYMENT</button>
+        </form>
+        <div id="enrollment-success" class="modal-success-state" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h4>Enrollment Request Received!</h4>
+          <p>We have received your details for <strong>₹<span id="succ-amt">5,000</span>/month</strong> Gold Savings Scheme.</p>
+          <p class="whatsapp-prompt-text">To activate immediately, you can chat with our coordinator on WhatsApp:</p>
+          <a href="#" id="wa-enroll-link" target="_blank" class="btn btn-whatsapp-direct">
+            CHAT NOW TO CONFIRM
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart / Enquiry Basket Dialog -->
+  <div class="modal-backdrop" id="cart-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="close-cart">&times;</button>
+      <div class="modal-header">
+        <h3>Your Enquiry Basket</h3>
+        <p>Review the designs you wish to enquire about or customize.</p>
+      </div>
+      <div class="modal-body">
+        <div id="cart-empty-state" class="empty-state">
+          <p class="empty-icon">🛍️</p>
+          <p>Your basket is currently empty.</p>
+          <button class="btn btn-primary" id="continue-shopping">Browse Catalog</button>
+        </div>
+        <div id="cart-content-state" style="display:none;">
+          <div class="cart-items-list" id="cart-items-container">
+            <!-- Items will be rendered by JS -->
+          </div>
+          <div class="cart-summary-box">
+            <div class="summary-line">
+              <span>Selected Designs</span>
+              <strong id="cart-total-items">0 Items</strong>
+            </div>
+            <p class="summary-note">Submit this basket, and we will prepare quote options and design variables (weights, carats) for you.</p>
+          </div>
+          <button class="btn btn-primary w-100" id="submit-basket-btn">SEND ENQUIRY VIA WHATSAPP</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
